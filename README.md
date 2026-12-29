@@ -24,6 +24,7 @@
 <details><summary><b>React</b>   <img src="https://img.icons8.com/?size=100&id=48142&format=png&color=000000" width="20"/></summary>  
   <ul>
     <li><a href="https://react-cards-app-yw1h.onrender.com">React App</a></li>
+    <li><a href="https://visa-time-travel.vercel.app/">Visa Time</a></li>
   </ul>  
 </details>
 
