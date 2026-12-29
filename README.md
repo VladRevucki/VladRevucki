@@ -31,7 +31,7 @@
 <hr>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,sass,tailwind,ts,react,vite,nodejs,nextjs,npm,bootstrap,git,figma,vscode" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,sass,tailwind,php,laravel,materialui,vite,nodejs,bash,npm,bootstrap,git,github,figma,vscode,postman,codepen,docker" />
   </a>
 </p>
 
